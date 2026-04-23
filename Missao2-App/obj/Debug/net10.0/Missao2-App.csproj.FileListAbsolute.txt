@@ -1,0 +1,14 @@
+/home/Oajj/Missao2-Trabalho/Missao2-App/bin/Debug/net10.0/Missao2-App
+/home/Oajj/Missao2-Trabalho/Missao2-App/bin/Debug/net10.0/Missao2-App.deps.json
+/home/Oajj/Missao2-Trabalho/Missao2-App/bin/Debug/net10.0/Missao2-App.runtimeconfig.json
+/home/Oajj/Missao2-Trabalho/Missao2-App/bin/Debug/net10.0/Missao2-App.dll
+/home/Oajj/Missao2-Trabalho/Missao2-App/bin/Debug/net10.0/Missao2-App.pdb
+/home/Oajj/Missao2-Trabalho/Missao2-App/obj/Debug/net10.0/Missao2-App.GeneratedMSBuildEditorConfig.editorconfig
+/home/Oajj/Missao2-Trabalho/Missao2-App/obj/Debug/net10.0/Missao2-App.AssemblyInfoInputs.cache
+/home/Oajj/Missao2-Trabalho/Missao2-App/obj/Debug/net10.0/Missao2-App.AssemblyInfo.cs
+/home/Oajj/Missao2-Trabalho/Missao2-App/obj/Debug/net10.0/Missao2-App.csproj.CoreCompileInputs.cache
+/home/Oajj/Missao2-Trabalho/Missao2-App/obj/Debug/net10.0/Missao2-App.dll
+/home/Oajj/Missao2-Trabalho/Missao2-App/obj/Debug/net10.0/refint/Missao2-App.dll
+/home/Oajj/Missao2-Trabalho/Missao2-App/obj/Debug/net10.0/Missao2-App.pdb
+/home/Oajj/Missao2-Trabalho/Missao2-App/obj/Debug/net10.0/Missao2-App.genruntimeconfig.cache
+/home/Oajj/Missao2-Trabalho/Missao2-App/obj/Debug/net10.0/ref/Missao2-App.dll
